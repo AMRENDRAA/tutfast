@@ -1,0 +1,25 @@
+# Python bytecode artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Your Python Virtual Environment
+myenv/
+.venv/
+env/
+ENV/
+
+# Frontend dependencies (crucial so you don't upload millions of files)
+frontend/node_modules/
+node_modules/
+
+# Frontend local build outputs
+frontend/dist/
+frontend/build/
+
+# Local database files or logs
+*.db
+*.sqlite3
+.env
+.vscode/
